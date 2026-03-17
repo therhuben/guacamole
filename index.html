@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Análisis actualizado del fútbol mundial</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    body { font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; line-height: 1.6; margin: 0; padding: 0; background: #0b1120; color: #e5e7eb; }
+    header, footer { background: #020617; padding: 1.5rem 8vw; }
+    main { padding: 2rem 8vw 3rem; }
+    h1, h2, h3, h4 { color: #facc15; margin-top: 1.8rem; }
+    h1 { font-size: 2rem; }
+    h2 { font-size: 1.5rem; border-bottom: 1px solid #1f2937; padding-bottom: .4rem; }
+    h3 { font-size: 1.15rem; margin-top: 1.2rem; }
+    p { margin: .4rem 0 .8rem; }
+    ul { margin: .4rem 0 1rem 1.2rem; }
+    li { margin-bottom: .25rem; }
+    .tag { display: inline-block; padding: .15rem .5rem; border-radius: 999px; font-size: .75rem; margin-right: .35rem; background: #111827; color: #e5e7eb; border: 1px solid #374151; }
+    .region { margin-top: 2rem; padding: 1.25rem 1rem; border-radius: .75rem; background: #020617; border: 1px solid #1f2937; }
+    .subgrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.25rem; margin-top: .75rem; }
+    .card { padding: 1rem; border-radius: .75rem; background: #020617; border: 1px solid #111827; }
+    .pill-title { font-size: .8rem; text-transform: uppercase; letter-spacing: .08em; color: #9ca3af; margin-bottom: .35rem; }
+    .stat-list { list-style: none; padding-left: 0; }
+    .stat-list li::before { content: "• "; color: #facc15; }
+    .highlight { color: #fbbf24; font-weight: 600; }
+    .small { font-size: .85rem; color: #9ca3af; }
+    footer p { font-size: .8rem; color: #6b7280; }
+    @media (prefers-color-scheme: light) {
+      body { background: #f9fafb; color: #111827; }
+      header, footer { background: #111827; color: #e5e7eb; }
+      .region, .card { background: #ffffff; border-color: #e5e7eb; }
+      h1, h2, h3, h4 { color: #b45309; }
+      .tag { background: #f3f4f6; color: #111827; border-color: #e5e7eb; }
+      .highlight { color: #b45309; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Panorama actual del fútbol mundial</h1>
+    <p class="small">
+      Visión global de las principales ligas, jugadores, competiciones, mercado de fichajes y tendencias tácticas,
+      organizada por regiones y con contexto histórico.
+    </p>
+    <div>
+      <span class="tag">Ligas</span>
+      <span class="tag">Estrellas</span>
+      <span class="tag">Estadísticas</span>
+      <span class="tag">Táctica</span>
+      <span class="tag">Mercado</span>
+    </div>
+  </header>
+
+  <main>
+    <!-- Europa -->
+    <section class="region" id="europa">
+      <h2>Europa: el epicentro competitivo</h2>
+      <p>
+        Europa sigue concentrando la mayor parte del talento y de la inversión del fútbol mundial. Las grandes ligas
+        combinan tradición histórica, estructuras económicas potentes y una exposición mediática global que atrae a
+        los mejores jugadores y entrenadores.
+      </p>
+
+      <div class="subgrid">
+        <article class="card">
+          <div class="pill-title">Ligas principales</div>
+          <h3>Grandes ligas europeas</h3>
+          <ul>
+            <li><span class="highlight">LaLiga (España):</span> marcada por la rivalidad histórica entre sus grandes clubes y la aparición de nuevas figuras jóvenes.</li>
+            <li><span class="highlight">Premier League (Inglaterra):</span> altísimo ritmo, gran profundidad de plantillas y fuerte inversión extranjera.</li>
+            <li><span class="highlight">Serie A, Bundesliga y Ligue 1:</span> combinan tradición táctica, academias potentes y proyectos de clubes en crecimiento.</li>
+          </ul>
+          <p class="small">
+            La Champions League sigue siendo el escenario donde se mide el verdadero nivel de los proyectos europeos.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="pill-title">Jugadores y estadísticas</div>
+          <h3>Figuras y métricas clave</h3>
+          <p>
+            El foco estadístico se centra en métricas como goles, asistencias, contribuciones por 90 minutos, generación
+            de ocasiones y presión sin balón. Los atacantes dominantes conviven con centrocampistas creativos y
+            defensas cada vez más involucrados en la salida de balón.
+          </p>
+          <ul class="stat-list">
+            <li>Delanteros con altos registros de goles y xG.</li>
+            <li>Mediocentros que combinan volumen de pases progresivos y recuperación.</li>
+            <li>Laterales y centrales con peso en la construcción y el juego aéreo.</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <div class="pill-title">Competiciones</div>
+          <h3>Champions, Europa League y ligas</h3>
+          <p>
+            Las competiciones europeas de clubes marcan el calendario y condicionan la planificación de las plantillas.
+            La gestión de rotaciones, la profundidad del banquillo y la adaptación táctica a eliminatorias a doble
+            partido son factores decisivos.
+          </p>
+          <p class="small">
+            Los clubes que combinan rendimiento doméstico y europeo suelen apoyarse en plantillas amplias y modelos de juego flexibles.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Sudamérica -->
+    <section class="region" id="sudamerica">
+      <h2>Sudamérica: cantera de talento y pasión competitiva</h2>
+      <p>
+        Sudamérica mantiene su papel histórico como una de las mayores fuentes de talento del mundo. Las ligas locales
+        conviven con la constante exportación de jugadores jóvenes hacia Europa y otros mercados emergentes.
+      </p>
+
+      <div class="subgrid">
+        <article class="card">
+          <div class="pill-title">Contexto histórico</div>
+          <h3>Tradición de selecciones y clubes</h3>
+          <p>
+            Las selecciones sudamericanas han marcado la historia de los Mundiales y las Copas América, mientras que
+            clubes históricos han construido identidades muy reconocibles basadas en la técnica, la creatividad y la
+            intensidad competitiva.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="pill-title">Competiciones</div>
+          <h3>Ligas y torneos continentales</h3>
+          <ul>
+            <li><span class="highlight">Ligas nacionales:</span> campeonatos con fuerte arraigo local y gran rivalidad histórica.</li>
+            <li><span class="highlight">Copa Libertadores y Sudamericana:</span> torneos que combinan viajes largos, ambientes intensos y estilos muy diversos.</li>
+          </ul>
+          <p class="small">
+            El calendario comprimido y las diferencias económicas impulsan la salida temprana de muchas promesas.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="pill-title">Mercado de fichajes</div>
+          <h3>Exportación de talento</h3>
+          <p>
+            Muchos clubes sudamericanos se sostienen en un modelo de formación y venta: detectan talento joven, lo
+            desarrollan y lo transfieren a ligas con mayor poder adquisitivo. Esto influye en la continuidad de los
+            proyectos deportivos, pero mantiene un flujo constante de nuevas figuras.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Norteamérica y otras regiones -->
+    <section class="region" id="norteamerica-asia-africa">
+      <h2>Norteamérica, Asia y África: mercados en expansión</h2>
+      <p>
+        Más allá de Europa y Sudamérica, otras regiones están ganando peso tanto a nivel deportivo como económico,
+        impulsadas por nuevas inversiones, infraestructuras y estrategias de expansión global.
+      </p>
+
+      <div class="subgrid">
+        <article class="card">
+          <div class="pill-title">Norteamérica</div>
+          <h3>Ligas en crecimiento</h3>
+          <p>
+            Las ligas norteamericanas han apostado por estadios modernos, experiencias de aficionado muy cuidadas y
+            la llegada de jugadores de renombre en el tramo final de su carrera, combinados con talento local en
+            crecimiento y una estructura de franquicias.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="pill-title">Asia y Oriente Medio</div>
+          <h3>Inversión y visibilidad</h3>
+          <p>
+            En los últimos años se han intensificado las inversiones en clubes y ligas de Oriente Medio y Asia, con
+            fichajes de jugadores contrastados y proyectos que buscan elevar el nivel competitivo y la proyección
+            internacional de estas competiciones.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="pill-title">África</div>
+          <h3>Potencial de talento</h3>
+          <p>
+            África continúa siendo una fuente clave de talento, con jugadores que dan el salto a Europa desde edades
+            tempranas. El reto pasa por consolidar estructuras de formación y ligas locales más fuertes para retener
+            talento durante más tiempo.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Tendencias tácticas -->
+    <section class="region" id="tactica">
+      <h2>Tendencias tácticas contemporáneas</h2>
+      <p>
+        El fútbol actual está marcado por una gran riqueza táctica. Los entrenadores combinan ideas de presión alta,
+        control de la posesión, transiciones rápidas y estructuras híbridas que cambian entre fases ofensivas y
+        defensivas.
+      </p>
+
+      <div class="subgrid">
+        <article class="card">
+          <div class="pill-title">Modelos de juego</div>
+          <h3>Presión, posesión y transiciones</h3>
+          <ul>
+            <li><span class="highlight">Presión alta:</span> equipos que buscan recuperar el balón cerca del área rival.</li>
+            <li><span class="highlight">Posesión estructurada:</span> salida de balón elaborada, ocupación racional de espacios y paciencia en campo rival.</li>
+            <li><span class="highlight">Transiciones rápidas:</span> ataques verticales tras robo, aprovechando la velocidad de los atacantes.</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <div class="pill-title">Roles de los jugadores</div>
+          <h3>Versatilidad y especialización</h3>
+          <p>
+            Se valora cada vez más la versatilidad: laterales que actúan como interiores, centrales que inician juego,
+            delanteros que fijan centrales pero también participan en la creación. Al mismo tiempo, se mantienen
+            especialistas en remate, regate o último pase.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="pill-title">Datos y análisis</div>
+          <h3>Estadística avanzada</h3>
+          <p>
+            El uso de datos avanzados se ha generalizado: métricas como xG, xA, presiones exitosas, pases progresivos
+            o acciones defensivas por zona ayudan a perfilar el rendimiento real de jugadores y equipos más allá de
+            los números tradicionales.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Mercado de fichajes -->
+    <section class="region" id="mercado">
+      <h2>Mercado de fichajes y dinámica económica</h2>
+      <p>
+        El mercado de fichajes refleja el equilibrio de poder económico entre ligas y clubes. Las grandes potencias
+        europeas siguen liderando el gasto, mientras que otros mercados emergentes compiten ofreciendo salarios
+        elevados y proyectos ambiciosos.
+      </p>
+
+      <div class="subgrid">
+        <article class="card">
+          <div class="pill-title">Estrategias de clubes</div>
+          <h3>Modelos de inversión</h3>
+          <ul>
+            <li><span class="highlight">Clubes-estado y grandes inversores:</span> proyectos con fuerte respaldo financiero y plantillas de estrellas.</li>
+            <li><span class="highlight">Modelos sostenibles:</span> apuesta por cantera, scouting y revalorización de jugadores.</li>
+            <li><span class="highlight">Redes de clubes:</span> estructuras multi-club que comparten metodología y datos.</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <div class="pill-title">Juventud y proyección</div>
+          <h3>Valor de mercado y edad</h3>
+          <p>
+            Los jugadores jóvenes con alto techo de desarrollo concentran gran parte de la inversión. La combinación
+            de rendimiento inmediato y potencial futuro eleva su valor de mercado y convierte a las academias en un
+            activo estratégico.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="pill-title">Regulación</div>
+          <h3>Fair play financiero y normas</h3>
+          <p>
+            Las ligas y organismos internacionales ajustan sus normativas para equilibrar la competencia, controlar
+            el gasto y garantizar la sostenibilidad a largo plazo, aunque el debate sobre la eficacia de estas medidas
+            sigue abierto.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contexto histórico -->
+    <section class="region" id="historia">
+      <h2>Contexto histórico y evolución reciente</h2>
+      <p>
+        El fútbol ha pasado de ser un deporte principalmente local a un fenómeno globalizado. La televisión primero y
+        las plataformas digitales después han multiplicado la audiencia, mientras que la profesionalización de la
+        preparación física, el análisis de datos y la gestión deportiva ha elevado el nivel competitivo.
+      </p>
+      <p>
+        A lo largo de las últimas décadas, se ha producido una concentración de talento en un número reducido de
+        grandes clubes, pero al mismo tiempo han surgido proyectos capaces de desafiar ese dominio gracias a una
+        planificación inteligente, scouting global y modelos de juego muy definidos.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>
+      Este documento ofrece una visión general y estructurada del fútbol mundial. Puede ampliarse con datos concretos
+      de jugadores, clubes y competiciones según la temporada que se desee analizar.
+    </p>
+  </footer>
+</body>
+</html>
